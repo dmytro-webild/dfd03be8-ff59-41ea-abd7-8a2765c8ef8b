@@ -37,7 +37,7 @@ const NavbarYellowTile = ({ brand, logoSrc, navItems, cta, socials = [], menuTex
         className={`fixed left-[var(--gutter)] top-[clamp(1.25rem,2.1vw,1.875rem)] z-[62] flex min-h-[44px] max-w-[45vw] items-center transition-colors duration-300 ${open ? "text-primary-foreground" : "text-deep-foreground mix-blend-difference"}`}
       >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} decoding="async" className={`h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain ${open ? "" : "invert"}`} />
+          <img src={logoSrc} alt={brand} decoding="async" className={`h-[clamp(2.25rem,4vw,3.5rem)] max-h-[56px] w-auto object-contain transition-all duration-300 ${open ? "" : "invert brightness-110 contrast-110"}`} />
         ) : (
           <p className="truncate font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none pb-[0.2em] -mb-[0.2em]">{brand}</p>
         )}

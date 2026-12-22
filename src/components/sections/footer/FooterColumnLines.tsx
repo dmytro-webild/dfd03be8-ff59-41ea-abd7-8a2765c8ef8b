@@ -54,7 +54,7 @@ const FooterColumnLines = ({ brand, logoSrc, columns, credit, legalLinks = [], a
         <div className="grid gap-[clamp(2.5rem,6vw,3rem)] lg:grid-cols-[1fr_auto] lg:gap-x-[var(--gap)]">
           <a href="#" aria-label={brand} className="flex min-w-0 items-start">
             {logoSrc ? (
-              <Media src={logoSrc} alt={brand} decoding="async" loading="lazy" className="h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain" />
+              <Media src={logoSrc} alt={brand} decoding="async" loading="lazy" className="h-[clamp(2rem,3vw,2.75rem)] w-auto object-contain" />
             ) : (
               <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none [overflow-wrap:anywhere]">{brand}</p>
             )}
