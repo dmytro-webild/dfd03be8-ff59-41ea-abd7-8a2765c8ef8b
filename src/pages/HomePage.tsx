@@ -31,7 +31,7 @@ export default function HomePage() {
           }}
           secondaryButton={{
             text: "Route planen",
-            href: "https://www.google.com/maps/search/?api=1&query=One+Place+Coiffeur+Orpund&query_place_id=ChIJg3rYuAwfjkcRRRtRfhWApn8"
+            href: "https://search.google.com/local/writereview?placeid=ChIJg3rYuAwfjkcRRRtRfhWApn8"
           }}
         />
       </div>
@@ -230,7 +230,7 @@ export default function HomePage() {
           }}
           secondaryCta={{
             text: "Google Bewertung",
-            href: "https://www.google.com/maps/search/?api=1&query=One+Place+Coiffeur+Orpund&query_place_id=ChIJg3rYuAwfjkcRRRtRfhWApn8"
+            href: "https://search.google.com/local/writereview?placeid=ChIJg3rYuAwfjkcRRRtRfhWApn8"
           }}
         />
       </div>
